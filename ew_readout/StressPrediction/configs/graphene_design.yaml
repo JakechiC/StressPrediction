@@ -20,9 +20,10 @@ environment:
   vacancies: 9
   top_k_atoms: 100
   reward:
+    # T = 20 eV, as in the paper.
     threshold:
       value: 20.0
-      unit: GPa*A^3
+      unit: eV
     scale: 1.0
 agent:
   hidden_channels: 128
